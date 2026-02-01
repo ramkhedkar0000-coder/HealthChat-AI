@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="glassBackgroundColor" format="color" />
+    <attr name="glassStrokeColor" format="color" />
+    <attr name="mainBackground" format="reference" />
+    <attr name="userBubbleColor" format="color" />
+</resources>

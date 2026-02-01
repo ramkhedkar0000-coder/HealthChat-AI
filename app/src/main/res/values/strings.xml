@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">HealthChat AI</string>
+    
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Your AI Health Companion</string>
+    <string name="onboarding_desc_1">Get instant medical answers and personalized advice from our advanced AI doctor, available 24/7.</string>
+    
+    <string name="onboarding_title_2">Intelligent Symptom Analysis</string>
+    <string name="onboarding_desc_2">Simply describe your symptoms to receive accurate insights and recommended next steps.</string>
+    
+    <string name="onboarding_title_3">Daily Wellness Wisdom</string>
+    <string name="onboarding_desc_3">Stay ahead of your health with curated articles and tips designed just for you.</string>
+    
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+    
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="remember_me">Remember me</string>
+    <string name="or_continue_with">Or continue with</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="sign_in_with_apple">Sign in with Apple</string>
+    
+    <!-- Chat -->
+    <string name="chat_hint">Type your health question here…</string>
+    <string name="send">Send</string>
+    <string name="clear_chat">Clear Chat</string>
+    <string name="new_chat">New Chat</string>
+    <string name="no_messages">Start a conversation by asking a health question</string>
+    <string name="typing">AI is typing…</string>
+    
+    <!-- Home -->
+    <string name="home">Home</string>
+    <string name="chat">Chat</string>
+    <string name="symptom_checker">Symptom Checker</string>
+    <string name="health_tips">Health Tips</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    
+    <!-- Symptom Checker -->
+    <string name="symptom_checker_title">Symptom Checker</string>
+    <string name="symptom_checker_desc">Describe your symptoms and get AI-powered health insights</string>
+    <string name="describe_symptoms">Describe your symptoms</string>
+    <string name="symptom_hint">Example: Headache, fever, and fatigue for 2 days</string>
+    <string name="analyze_symptoms">Analyze Symptoms</string>
+    <string name="symptoms_placeholder">Enter your symptoms here…</string>
+    
+    <!-- Health Tips -->
+    <string name="health_tips_title">Health Tips &amp; Articles</string>
+    <string name="health_tips_desc">Expert advice to keep you healthy</string>
+    <string name="daily_tips">Daily Tips</string>
+    <string name="articles">Articles</string>
+    <string name="no_tips">No tips available at the moment</string>
+    
+    <!-- Profile & Settings -->
+    <string name="profile_title">Profile</string>
+    <string name="settings_title">Settings</string>
+    <string name="account">Account</string>
+    <string name="notifications">Notifications</string>
+    <string name="privacy">Privacy</string>
+    <string name="about">About</string>
+    <string name="logout">Logout</string>
+    <string name="version">Version</string>
+    <string name="app_info">HealthChat AI - Your AI Health Assistant</string>
+    
+    <!-- Subscription -->
+    <string name="upgrade_to_pro">Upgrade to Pro</string>
+    <string name="pro">Pro</string>
+    <string name="free">Free</string>
+    <string name="subscription">Subscription</string>
+    <string name="manage_subscription">Manage Subscription</string>
+    <string name="restore_purchases">Restore Purchases</string>
+    <string name="subscribe">Subscribe</string>
+    <string name="paywall_title">Unlock Pro Features</string>
+    <string name="paywall_subtitle">Get unlimited access to all features</string>
+    <string name="free_tier">Free Tier</string>
+    <string name="pro_tier">Pro Tier</string>
+    <string name="feature_locked">This feature requires Pro subscription</string>
+    <string name="monthly_subscription">Monthly</string>
+    <string name="yearly_subscription">Yearly</string>
+    <string name="best_value">Best Value</string>
+    <string name="per_month">/month</string>
+    <string name="per_year">/year</string>
+    <string name="free_trial">7-day free trial</string>
+    <string name="cancel_anytime">Cancel anytime</string>
+    
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="error">Error</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="submit">Submit</string>
+    <string name="back">Back</string>
+</resources>

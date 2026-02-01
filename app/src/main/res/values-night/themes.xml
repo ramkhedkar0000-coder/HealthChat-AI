@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark mode theme -->
+    <style name="Theme.AIVirtualDoctor" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color (Green for health app) -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/primary_light</item>
+        <item name="colorSecondaryVariant">@color/primary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <!-- Background colors for dark mode -->
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/text_primary_dark</item>
+        
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- Text colors for dark mode -->
+        <item name="android:textColor">@color/text_primary_dark</item>
+        <item name="android:textColorSecondary">@color/text_secondary_dark</item>
+
+        <!-- Glassmorphism Attributes -->
+        <item name="glassBackgroundColor">@color/glass_bg_dark</item>
+        <item name="glassStrokeColor">@color/glass_stroke_dark</item>
+
+        <item name="mainBackground">@drawable/main_bg_gradient_dark</item>
+        <item name="userBubbleColor">@color/glass_primary_dark</item>
+    </style>
+</resources>
