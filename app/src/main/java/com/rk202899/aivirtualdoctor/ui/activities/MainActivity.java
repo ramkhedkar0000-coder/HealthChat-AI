@@ -40,7 +40,7 @@ public class MainActivity extends AppCompatActivity {
         // Make status bar transparent for modern look
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
             getWindow().setDecorFitsSystemWindows(false);
-            getWindow().getInsetsController().hide(WindowInsetsController.Type.statusBars());
+            getWindow().getInsetsController().hide(android.view.WindowInsets.Type.statusBars());
             getWindow().getInsetsController().setSystemBarsBehavior(WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
         } else {
             getWindow().getDecorView().setSystemUiVisibility(
